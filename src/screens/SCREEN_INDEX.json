@@ -1,0 +1,74 @@
+[
+  {
+    "screenId": "999fe37fbb4c4968880b4932be9ec0b6",
+    "title": "Boş Durum Sayfası",
+    "componentName": "BosDurumSayfasi",
+    "file": "src/screens/BosDurumSayfasi.tsx",
+    "buttons": 5,
+    "inputs": 0,
+    "links": 4
+  },
+  {
+    "screenId": "a2cd9c0c64f2438db062185910dc7edb",
+    "title": "Hata Durum Sayfası",
+    "componentName": "HataDurumSayfasi",
+    "file": "src/screens/HataDurumSayfasi.tsx",
+    "buttons": 6,
+    "inputs": 0,
+    "links": 4
+  },
+  {
+    "screenId": "1d9058afe3ba434986c0fd9c2f656b6e",
+    "title": "Profil Paneli",
+    "componentName": "ProfilPaneli",
+    "file": "src/screens/ProfilPaneli.tsx",
+    "buttons": 10,
+    "inputs": 3,
+    "links": 4
+  },
+  {
+    "screenId": "1f5c20a68fd1483889e5178f05b8190b",
+    "title": "Ekle/Düzenle Formu",
+    "componentName": "EkleduzenleFormu",
+    "file": "src/screens/EkleduzenleFormu.tsx",
+    "buttons": 10,
+    "inputs": 3,
+    "links": 0
+  },
+  {
+    "screenId": "27bb1672cd8045b6afe26fba2646c286",
+    "title": "Ayarlar Sayfası",
+    "componentName": "AyarlarSayfasi",
+    "file": "src/screens/AyarlarSayfasi.tsx",
+    "buttons": 6,
+    "inputs": 5,
+    "links": 4
+  },
+  {
+    "screenId": "8245216390c74221b4c5645d485cf099",
+    "title": "İstatistik ve Analizler",
+    "componentName": "IstatistikVeAnalizler",
+    "file": "src/screens/IstatistikVeAnalizler.tsx",
+    "buttons": 4,
+    "inputs": 1,
+    "links": 4
+  },
+  {
+    "screenId": "24db8b7728e344f48d48554e5adf0200",
+    "title": "Ana Ekran (Dashboard)",
+    "componentName": "AnaEkranDashboard",
+    "file": "src/screens/AnaEkranDashboard.tsx",
+    "buttons": 9,
+    "inputs": 1,
+    "links": 4
+  },
+  {
+    "screenId": "0bb7e5af60bf4d84bc7e1520a8a51160",
+    "title": "Kapsül Detay Sayfası",
+    "componentName": "KapsulDetaySayfasi",
+    "file": "src/screens/KapsulDetaySayfasi.tsx",
+    "buttons": 8,
+    "inputs": 1,
+    "links": 5
+  }
+]
