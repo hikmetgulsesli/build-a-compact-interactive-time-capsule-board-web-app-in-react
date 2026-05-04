@@ -1,0 +1,1238 @@
+[
+  {
+    "screenId": "999fe37fbb4c4968880b4932be9ec0b6",
+    "screenTitle": "Boş Durum Sayfası",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 120
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "İlk Kapsülünü Oluştur",
+        "line": 199
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 120
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 139
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "İlk Kapsülünü Oluştur",
+        "line": 199
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 9,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "a2cd9c0c64f2438db062185910dc7edb",
+    "screenTitle": "Hata Durum Sayfası",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 129
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 149
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 152
+      },
+      {
+        "type": "button",
+        "label": "Verileri Temizle",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Tekrar Dene",
+        "line": 196
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 129
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 149
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 152
+      },
+      {
+        "type": "button",
+        "label": "Verileri Temizle",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Tekrar Dene",
+        "line": 196
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 10,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "1d9058afe3ba434986c0fd9c2f656b6e",
+    "screenTitle": "Profil Paneli",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 135
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 200
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Planı Yönet",
+        "line": 260
+      },
+      {
+        "type": "button",
+        "label": "Şifre Değiştir",
+        "line": 266
+      },
+      {
+        "type": "button",
+        "label": "İki Adımlı Doğrulama",
+        "line": 273
+      },
+      {
+        "type": "button",
+        "label": "Çıkış Yap",
+        "line": 284
+      },
+      {
+        "type": "input",
+        "label": "Search...",
+        "inputType": "text",
+        "placeholder": "Search...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 230
+      },
+      {
+        "type": "input",
+        "label": "email",
+        "inputType": "email",
+        "line": 238
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 127
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 135
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 139
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 200
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Planı Yönet",
+        "line": 260
+      },
+      {
+        "type": "button",
+        "label": "Şifre Değiştir",
+        "line": 266
+      },
+      {
+        "type": "button",
+        "label": "İki Adımlı Doğrulama",
+        "line": 273
+      },
+      {
+        "type": "button",
+        "label": "Çıkış Yap",
+        "line": 284
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search...",
+        "inputType": "text",
+        "placeholder": "Search...",
+        "line": 158
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 230
+      },
+      {
+        "type": "input",
+        "label": "email",
+        "inputType": "email",
+        "line": 238
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 17,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "1f5c20a68fd1483889e5178f05b8190b",
+    "screenTitle": "Ekle/Düzenle Formu",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "close",
+        "line": 113
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "Kaydet",
+        "line": 175
+      },
+      {
+        "type": "input",
+        "label": "Kapsül için bir başlık girin",
+        "inputType": "text",
+        "placeholder": "Kapsül için bir başlık girin",
+        "line": 122
+      },
+      {
+        "type": "input",
+        "label": "Geleceğe mesajınızı buraya yazın...",
+        "inputType": "textarea",
+        "placeholder": "Geleceğe mesajınızı buraya yazın...",
+        "line": 128
+      },
+      {
+        "type": "input",
+        "label": "date",
+        "inputType": "date",
+        "line": 136
+      },
+      {
+        "type": "input",
+        "label": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+        "inputType": "text",
+        "placeholder": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+        "line": 158
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 118
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "close",
+        "line": 113
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "Kaydet",
+        "line": 175
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Kapsül için bir başlık girin",
+        "inputType": "text",
+        "placeholder": "Kapsül için bir başlık girin",
+        "line": 122
+      },
+      {
+        "type": "input",
+        "label": "Geleceğe mesajınızı buraya yazın...",
+        "inputType": "textarea",
+        "placeholder": "Geleceğe mesajınızı buraya yazın...",
+        "line": 128
+      },
+      {
+        "type": "input",
+        "label": "date",
+        "inputType": "date",
+        "line": 136
+      },
+      {
+        "type": "input",
+        "label": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+        "inputType": "text",
+        "placeholder": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+        "line": 158
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 10,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "27bb1672cd8045b6afe26fba2646c286",
+    "screenTitle": "Ayarlar Sayfası",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 155
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 122
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 129
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "Verileri Dışa Aktar",
+        "line": 264
+      },
+      {
+        "type": "button",
+        "label": "Tüm Verileri Sil",
+        "line": 269
+      },
+      {
+        "type": "input",
+        "label": "Ara...",
+        "inputType": "text",
+        "placeholder": "Ara...",
+        "line": 119
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 193
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 200
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 237
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 247
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 155
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 162
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 122
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 129
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "Verileri Dışa Aktar",
+        "line": 264
+      },
+      {
+        "type": "button",
+        "label": "Tüm Verileri Sil",
+        "line": 269
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Ara...",
+        "inputType": "text",
+        "placeholder": "Ara...",
+        "line": 119
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 193
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 200
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 216
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 237
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 247
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 16,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "8245216390c74221b4c5645d485cf099",
+    "screenTitle": "İstatistik ve Analizler",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 153
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 178
+      },
+      {
+        "type": "input",
+        "label": "Kapsüllerde ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde ara...",
+        "line": 165
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 253
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 147
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 153
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 178
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Kapsüllerde ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde ara...",
+        "line": 165
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 253
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 10,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "24db8b7728e344f48d48554e5adf0200",
+    "screenTitle": "Ana Ekran (Dashboard)",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 164
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 168
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 172
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 201
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 205
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "Tümü",
+        "line": 222
+      },
+      {
+        "type": "button",
+        "label": "Kilitli",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Açık",
+        "line": 224
+      },
+      {
+        "type": "button",
+        "label": "Önizleme",
+        "line": 325
+      },
+      {
+        "type": "input",
+        "label": "Kapsüllerde ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde ara...",
+        "line": 197
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 164
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 168
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 172
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 176
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 201
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 205
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "Tümü",
+        "line": 222
+      },
+      {
+        "type": "button",
+        "label": "Kilitli",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Açık",
+        "line": 224
+      },
+      {
+        "type": "button",
+        "label": "Önizleme",
+        "line": 325
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Kapsüllerde ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde ara...",
+        "line": 197
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 14,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "0bb7e5af60bf4d84bc7e1520a8a51160",
+    "screenTitle": "Kapsül Detay Sayfası",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 113
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 151
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 154
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "Favorilere Ekle",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Düzenle",
+        "line": 177
+      },
+      {
+        "type": "button",
+        "label": "Arşivle",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Sil",
+        "line": 183
+      },
+      {
+        "type": "input",
+        "label": "Kapsüllerde Ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde Ara...",
+        "line": 145
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Panel",
+        "href": "#",
+        "line": 113
+      },
+      {
+        "type": "link",
+        "label": "Zaman Çizelgesi",
+        "href": "#",
+        "line": 117
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "Ayarlar",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Arşiv",
+        "href": "#",
+        "line": 169
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Kapsül Oluştur",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 151
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 154
+      },
+      {
+        "type": "button",
+        "label": "Yeni Kapsül",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "Favorilere Ekle",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Düzenle",
+        "line": 177
+      },
+      {
+        "type": "button",
+        "label": "Arşivle",
+        "line": 180
+      },
+      {
+        "type": "button",
+        "label": "Sil",
+        "line": 183
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Kapsüllerde Ara...",
+        "inputType": "text",
+        "placeholder": "Kapsüllerde Ara...",
+        "line": 145
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 14,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
