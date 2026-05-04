@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zaman Kapsülü - Profil Paneli</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-secondary": "#233144",
+                        "surface-bright": "#373942",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "inverse-primary": "#0053db",
+                        "on-primary-fixed": "#00174b",
+                        "secondary-fixed": "#d5e3fc",
+                        "primary": "#b4c5ff",
+                        "surface-container": "#1d1f27",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container-low": "#191b23",
+                        "on-surface": "#e1e2ed",
+                        "on-primary-container": "#eeefff",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "on-tertiary": "#581e00",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-background": "#e1e2ed",
+                        "inverse-surface": "#e1e2ed",
+                        "outline": "#8d90a0",
+                        "background": "#11131b",
+                        "error": "#ffb4ab",
+                        "surface": "#11131b",
+                        "outline-variant": "#434655",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "primary-container": "#2563eb",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "secondary-container": "#3c4a5e",
+                        "surface-variant": "#32343d",
+                        "error-container": "#93000a",
+                        "surface-tint": "#b4c5ff",
+                        "surface-dim": "#11131b",
+                        "on-primary": "#002a78",
+                        "surface-container-high": "#282a32",
+                        "inverse-on-surface": "#2e3039",
+                        "tertiary": "#ffb596",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-container": "#bc4800",
+                        "on-secondary-container": "#abb9d1",
+                        "on-tertiary-container": "#ffede6",
+                        "surface-container-lowest": "#0c0e16",
+                        "secondary": "#b9c7df",
+                        "surface-container-highest": "#32343d",
+                        "on-tertiary-fixed": "#360f00",
+                        "on-surface-variant": "#c3c6d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "grid_columns": "12",
+                        "stack-sm": "8px",
+                        "margin": "32px",
+                        "gutter": "24px",
+                        "stack-xs": "4px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h3": ["20px", { "lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "h2": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<!-- SideNavBar -->
+<nav class="fixed left-0 top-0 h-full w-64 border-r border-slate-800 flat no shadows flex flex-col py-6 bg-slate-900 z-50">
+<div class="px-6 mb-8">
+<div class="text-lg font-black text-blue-500 font-h2">Kapsül Vault</div>
+<div class="font-body-sm text-slate-400 mt-stack-xs">Güvenli Arşiv</div>
+</div>
+<div class="flex-1 px-4 space-y-stack-sm">
+<a class="flex items-center gap-stack-md px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800/50 transition-all active:scale-95 duration-150 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Panel
+            </a>
+<a class="flex items-center gap-stack-md px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800/50 transition-all active:scale-95 duration-150 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="timeline">timeline</span>
+                Zaman Çizelgesi
+            </a>
+<a class="flex items-center gap-stack-md px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800/50 transition-all active:scale-95 duration-150 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="archive">archive</span>
+                Arşiv
+            </a>
+<a class="flex items-center gap-stack-md px-4 py-3 rounded-lg bg-blue-600/10 text-blue-500 border-r-2 border-blue-500 hover:bg-slate-800/50 transition-all active:scale-95 duration-150 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Ayarlar
+            </a>
+</div>
+<div class="px-6 mt-auto">
+<button class="w-full bg-primary-container text-on-primary-container hover:brightness-110 py-3 rounded-lg font-body-sm font-medium transition-colors">
+                Kapsül Oluştur
+            </button>
+</div>
+</nav>
+<!-- Main Content Area with Top Navbar -->
+<div class="flex-1 ml-64 relative min-h-screen">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 flex items-center justify-between px-6 z-40 bg-slate-900 border-b border-slate-800 flat no shadows transition-colors duration-200 ease-in-out">
+<div class="flex items-center gap-4">
+<div class="text-xl font-bold text-slate-50 dark:text-white font-h2">Zaman Kapsülü</div>
+<div class="relative hidden md:block ml-margin">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm" data-icon="search">search</span>
+<input class="bg-surface-container border border-outline-variant rounded-full pl-10 pr-4 py-1.5 text-body-sm text-on-surface focus:border-primary-container focus:ring-2 focus:ring-primary-container/50 outline-none w-64 transition-all placeholder:text-slate-500" placeholder="Search..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-stack-lg font-inter text-sm antialiased">
+<div class="flex gap-stack-md">
+<button class="text-slate-400 hover:text-slate-50 hover:bg-slate-800 p-2 rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-slate-400 hover:text-slate-50 hover:bg-slate-800 p-2 rounded-full transition-colors flex items-center justify-center relative">
+<span class="material-symbols-outlined text-blue-500" data-icon="account_circle">account_circle</span>
+<div class="absolute -top-1 -right-1 w-3 h-3 bg-error rounded-full border-2 border-slate-900"></div>
+</button>
+</div>
+<button class="bg-primary-container text-white px-4 py-2 rounded-lg font-medium hover:brightness-110 transition-colors">
+                    Yeni Kapsül
+                </button>
+</div>
+</header>
+<!-- Canvas / Dashboard Content (Blurred behind modal) -->
+<main class="pt-24 px-8 pb-12 w-full max-w-[1400px] mx-auto filter blur-sm pointer-events-none opacity-50">
+<div class="mb-8">
+<h1 class="font-h1 text-on-surface">Hesap Ayarları</h1>
+<p class="font-body-md text-slate-400 mt-2">Kişisel bilgilerinizi ve güvenlik tercihlerinizi yönetin.</p>
+</div>
+<!-- Fake Content for background context -->
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-8 bg-surface-container border border-outline-variant rounded-xl p-stack-lg h-96 flex items-center justify-center">
+<span class="text-slate-500 font-body-sm">Main Content Canvas</span>
+</div>
+<div class="col-span-4 bg-surface-container border border-outline-variant rounded-xl p-stack-lg h-96 flex items-center justify-center">
+<span class="text-slate-500 font-body-sm">Sidebar Widget</span>
+</div>
+</div>
+</main>
+<!-- Profile Modal / Sliding Panel (Right Side) -->
+<!-- Background Overlay -->
+<div class="fixed inset-0 bg-background/80 z-50 backdrop-blur-sm transition-opacity"></div>
+<!-- Panel -->
+<aside class="fixed right-0 top-0 h-full w-[400px] bg-surface border-l border-outline-variant z-50 shadow-[-10px_0_30px_rgba(0,0,0,0.5)] transform translate-x-0 transition-transform duration-300 ease-in-out flex flex-col">
+<!-- Panel Header -->
+<div class="flex items-center justify-between p-stack-lg border-b border-outline-variant">
+<h2 class="font-h2 text-on-surface">Profil</h2>
+<button class="text-slate-400 hover:text-on-surface transition-colors p-1 rounded-full hover:bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Panel Content Scrollable Area -->
+<div class="flex-1 overflow-y-auto p-stack-lg space-y-stack-lg">
+<!-- User Identity Section -->
+<div class="flex flex-col items-center justify-center pb-stack-lg border-b border-outline-variant">
+<div class="relative mb-stack-md">
+<img alt="Kullanıcı Profil Fotoğrafı" class="w-24 h-24 rounded-full border-2 border-outline-variant object-cover" data-alt="A hyper-realistic portrait of a modern professional in a minimalist setting. The lighting is moody and cinematic, characterized by deep shadows and stark white highlights, perfectly aligning with a sleek dark-mode corporate SaaS aesthetic. The subject exudes quiet confidence, standing against a completely dark background that emphasizes focus and security." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz6wuCaywXJB9eA1AG5woqYdCGLjJeH1-7we2IfU39hTJ2vQqYFAMlZxwfo_BACZvz3M32PloFuoSJjMc_QiouKAZmk7gYMMIydI9qaiFtPwa-BdJiqUDVB6wA5TrLidlSAAN-i4IoOygsGNEMXcvhUuIqTG7gyPnVM5sPFqwuol0y2bnb9OpVrE9uerunNk2JPxYwqiL5l7YUmpJ4zKfEmwoRp4BYiRTe55g1z4UdzYREq4-4ZUtZZaJkEuFgFWw4s6tGM7f5thk"/>
+<button class="absolute bottom-0 right-0 bg-surface-variant text-on-surface p-1.5 rounded-full border border-outline-variant hover:border-primary-container hover:text-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+</button>
+</div>
+<h3 class="font-h3 text-on-surface mb-1">Alex Mercer</h3>
+<p class="font-body-sm text-slate-400">alex.mercer@vault.io</p>
+<div class="mt-stack-md bg-emerald-900/30 border border-emerald-800 rounded-full px-3 py-1 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="font-label-caps text-emerald-400 tracking-wider">PRO PLAN AKTİF</span>
+</div>
+</div>
+<!-- Account Details Forms/Bento Layout -->
+<div class="space-y-stack-md">
+<h4 class="font-label-caps text-slate-500 uppercase">Hesap Bilgileri</h4>
+<div class="space-y-stack-sm">
+<!-- Input Group 1 -->
+<div>
+<label class="block font-body-sm text-slate-400 mb-1 pl-1">Kullanıcı Adı</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-[18px]" data-icon="person">person</span>
+<input class="w-full bg-background border border-outline-variant rounded-lg pl-10 pr-4 py-2.5 text-body-md text-on-surface focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none transition-all opacity-80 cursor-default" readonly="" type="text" value="Alex Mercer"/>
+</div>
+</div>
+<!-- Input Group 2 -->
+<div>
+<label class="block font-body-sm text-slate-400 mb-1 pl-1">E-posta Adresi</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-[18px]" data-icon="mail">mail</span>
+<input class="w-full bg-background border border-outline-variant rounded-lg pl-10 pr-4 py-2.5 text-body-md text-on-surface focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none transition-all opacity-80 cursor-default" readonly="" type="email" value="alex.mercer@vault.io"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Subscription Status Card -->
+<div class="bg-surface-container-high border border-outline-variant rounded-xl p-stack-md">
+<div class="flex items-start justify-between mb-stack-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+<h4 class="font-h3 text-on-surface text-base">Vault Premium</h4>
+</div>
+<span class="font-body-sm text-slate-400">Yıllık Plan</span>
+</div>
+<p class="font-body-sm text-slate-400 mb-stack-md">10TB Güvenli Arşiv Alanı • 12 Kasım 2024'te yenilenecek.</p>
+<div class="w-full bg-surface-container-lowest rounded-full h-1.5 mb-2">
+<div class="bg-primary-container h-1.5 rounded-full" style="width: 45%"></div>
+</div>
+<div class="flex justify-between text-xs text-slate-500 font-body-sm">
+<span>4.5 TB Kullanılan</span>
+<span>10 TB Toplam</span>
+</div>
+<button class="mt-stack-md w-full border border-outline-variant text-on-surface hover:bg-surface-variant hover:border-primary-container py-2 rounded-lg font-body-sm font-medium transition-colors flex items-center justify-center gap-2">
+                        Planı Yönet
+                    </button>
+</div>
+<!-- Security Links -->
+<div class="space-y-1">
+<button class="w-full flex items-center justify-between p-3 rounded-lg hover:bg-surface-variant transition-colors group border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary-container transition-colors" data-icon="lock">lock</span>
+<span class="font-body-md text-on-surface">Şifre Değiştir</span>
+</div>
+<span class="material-symbols-outlined text-slate-500" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-3 rounded-lg hover:bg-surface-variant transition-colors group border border-transparent hover:border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary-container transition-colors" data-icon="security">security</span>
+<span class="font-body-md text-on-surface">İki Adımlı Doğrulama</span>
+</div>
+<span class="material-symbols-outlined text-slate-500" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Panel Footer Actions -->
+<div class="p-stack-lg border-t border-outline-variant bg-surface">
+<button class="w-full bg-error-container/20 border border-error-container text-error hover:bg-error-container hover:text-on-error-container py-3 rounded-lg font-body-md font-medium transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+                    Çıkış Yap
+                </button>
+</div>
+</aside>
+</div>
+</body></html>

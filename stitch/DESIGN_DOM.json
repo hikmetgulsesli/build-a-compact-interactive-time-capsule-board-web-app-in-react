@@ -1,0 +1,3953 @@
+{
+  "generatedAt": "2026-05-04T12:28:47.795Z",
+  "screenCount": 8,
+  "screens": {
+    "0bb7e5af60bf4d84bc7e1520a8a51160": {
+      "screenId": "0bb7e5af60bf4d84bc7e1520a8a51160",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-64",
+            "border-r",
+            "border-slate-800",
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "flex",
+            "flex-col",
+            "md:ml-64",
+            "relative",
+            "h-full"
+          ],
+          "childCount": 45
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "bg-primary-container",
+            "text-white",
+            "py-2.5",
+            "rounded-lg",
+            "hover:bg-blue-700",
+            "transition-colors",
+            "active:scale-95",
+            "duration-150",
+            "font-body-sm",
+            "text-body-sm",
+            "font-semibold"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-2",
+            "rounded-full",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "p-2",
+            "rounded-full",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "ml-4",
+            "px-4",
+            "py-1.5",
+            "bg-primary-container",
+            "text-white",
+            "rounded-md",
+            "hover:bg-blue-700",
+            "transition-colors",
+            "font-medium"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Favorilere Ekle",
+          "classes": [
+            "p-2",
+            "rounded-lg",
+            "border",
+            "border-outline-variant",
+            "text-slate-300",
+            "hover:bg-slate-800",
+            "hover:text-white",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "group"
+          ],
+          "icon": "favorite",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/favorites",
+          "expectedRoute": "/favorites",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Düzenle",
+          "classes": [
+            "p-2",
+            "rounded-lg",
+            "border",
+            "border-outline-variant",
+            "text-slate-300",
+            "hover:bg-slate-800",
+            "hover:text-white",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Arşivle",
+          "classes": [
+            "p-2",
+            "rounded-lg",
+            "border",
+            "border-outline-variant",
+            "text-slate-300",
+            "hover:bg-slate-800",
+            "hover:text-white",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "inventory_2",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Sil",
+          "classes": [
+            "p-2",
+            "rounded-lg",
+            "border",
+            "border-error/50",
+            "text-error",
+            "hover:bg-error/10",
+            "hover:border-error",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Kapsüllerde Ara...",
+          "placeholder": "Kapsüllerde Ara...",
+          "name": "",
+          "classes": [
+            "w-64",
+            "bg-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-full",
+            "py-1.5",
+            "pl-10",
+            "pr-4",
+            "text-sm",
+            "text-on-surface",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary-container",
+            "focus:border-transparent",
+            "transition-all",
+            "placeholder:text-slate-500"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "hover:text-slate-200",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "add",
+        "search",
+        "notifications",
+        "account_circle",
+        "chevron_right",
+        "favorite",
+        "edit",
+        "delete",
+        "schedule",
+        "folder_special",
+        "lock",
+        "attach_file"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-R5Xg1PLgRWWcruef8PFQ3N9MoZ4ftr4VssllzH547O7gUdy80Fkos6BplqOYQ8UTX3Ry9RmjMfbYcIandy4BMtGop7jVi-RR7eIuQUREFAtWxB9zf3KP_PnQcU7Y0H_Uk2pys7KjrtSXpPQ6s9",
+          "alt": "Digital Time Capsule Cover"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "1"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Favorilere Ekle",
+          "icon": "favorite",
+          "action": "navigate",
+          "route": "/favorites",
+          "expectedBehavior": "navigate:/favorites"
+        },
+        {
+          "kind": "button",
+          "label": "Düzenle",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Arşivle",
+          "icon": "inventory_2",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Sil",
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Kapsüllerde Ara...",
+          "type": "text",
+          "placeholder": "Kapsüllerde Ara...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "active": true
+        }
+      ],
+      "title": "Kapsül Detay Sayfası"
+    },
+    "1d9058afe3ba434986c0fd9c2f656b6e": {
+      "screenId": "1d9058afe3ba434986c0fd9c2f656b6e",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-64",
+            "border-r",
+            "border-slate-800",
+            "flat",
+            "no",
+            "shadows"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "left-64",
+            "h-16",
+            "flex",
+            "items-center",
+            "justify-between",
+            "px-6",
+            "z-40"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "pt-24",
+            "px-8",
+            "pb-12",
+            "w-full",
+            "max-w-[1400px]",
+            "mx-auto",
+            "filter",
+            "blur-sm",
+            "pointer-events-none",
+            "opacity-50"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "aside",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "right-0",
+            "top-0",
+            "h-full",
+            "w-[400px]",
+            "bg-surface",
+            "border-l",
+            "border-outline-variant",
+            "z-50",
+            "shadow-[-10px_0_30px_rgba(0,0,0,0.5)]"
+          ],
+          "childCount": 21
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:brightness-110",
+            "py-3",
+            "rounded-lg",
+            "font-body-sm",
+            "font-medium",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-50",
+            "hover:bg-slate-800",
+            "p-2",
+            "rounded-full",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-50",
+            "hover:bg-slate-800",
+            "p-2",
+            "rounded-full",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "relative"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "bg-primary-container",
+            "text-white",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "font-medium",
+            "hover:brightness-110",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "close",
+          "classes": [
+            "text-slate-400",
+            "hover:text-on-surface",
+            "transition-colors",
+            "p-1",
+            "rounded-full",
+            "hover:bg-surface-variant",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "classes": [
+            "absolute",
+            "bottom-0",
+            "right-0",
+            "bg-surface-variant",
+            "text-on-surface",
+            "p-1.5",
+            "rounded-full",
+            "border",
+            "border-outline-variant",
+            "hover:border-primary-container",
+            "hover:text-primary-container",
+            "transition-colors",
+            "shadow-sm"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Planı Yönet",
+          "classes": [
+            "mt-stack-md",
+            "w-full",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "hover:border-primary-container",
+            "py-2",
+            "rounded-lg",
+            "font-body-sm",
+            "font-medium",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Şifre Değiştir",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "justify-between",
+            "p-3",
+            "rounded-lg",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "group",
+            "border",
+            "border-transparent",
+            "hover:border-outline-variant"
+          ],
+          "icon": "lock",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "İki Adımlı Doğrulama",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "justify-between",
+            "p-3",
+            "rounded-lg",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "group",
+            "border",
+            "border-transparent",
+            "hover:border-outline-variant"
+          ],
+          "icon": "security",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Çıkış Yap",
+          "classes": [
+            "w-full",
+            "bg-error-container/20",
+            "border",
+            "border-error-container",
+            "text-error",
+            "hover:bg-error-container",
+            "hover:text-on-error-container",
+            "py-3",
+            "rounded-lg",
+            "font-body-md",
+            "font-medium",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/logout",
+          "expectedRoute": "/logout",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "bg-surface-container",
+            "border",
+            "border-outline-variant",
+            "rounded-full",
+            "pl-10",
+            "pr-4",
+            "py-1.5",
+            "text-body-sm",
+            "text-on-surface",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "outline-none",
+            "w-64",
+            "transition-all",
+            "placeholder:text-slate-500"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "text",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-10",
+            "pr-4",
+            "py-2.5",
+            "text-body-md",
+            "text-on-surface",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/20",
+            "outline-none",
+            "transition-all",
+            "opacity-80",
+            "cursor-default"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "email",
+          "label": "email",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "pl-10",
+            "pr-4",
+            "py-2.5",
+            "text-body-md",
+            "text-on-surface",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/20",
+            "outline-none",
+            "transition-all",
+            "opacity-80",
+            "cursor-default"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "search",
+        "notifications",
+        "account_circle",
+        "close",
+        "edit",
+        "person",
+        "mail",
+        "workspace_premium",
+        "lock",
+        "chevron_right",
+        "security",
+        "logout"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBz6wuCaywXJB9eA1AG5woqYdCGLjJeH1-7we2IfU39hTJ2vQqYFAMlZxwfo_BACZvz3M32PloFuoSJjMc_QiouKAZmk7gYMMIydI9qaiFtPwa-BdJiqUDVB6wA5TrLidlSAAN-i4IoOygsGNEMXc",
+          "alt": "Kullanıcı Profil Fotoğrafı"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 12,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "close",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Planı Yönet",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Şifre Değiştir",
+          "icon": "lock",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "İki Adımlı Doğrulama",
+          "icon": "security",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Çıkış Yap",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "/logout",
+          "expectedBehavior": "navigate:/logout"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "text",
+          "type": "text",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "email",
+          "type": "email",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": null,
+          "active": true
+        }
+      ],
+      "title": "Profil Paneli"
+    },
+    "1f5c20a68fd1483889e5178f05b8190b": {
+      "screenId": "1f5c20a68fd1483889e5178f05b8190b",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "overflow-y-auto",
+            "w-full",
+            "flex",
+            "flex-col",
+            "items-center",
+            "py-12",
+            "px-6"
+          ],
+          "childCount": 13
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "close",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-2",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "İptal",
+          "classes": [
+            "px-6",
+            "py-2",
+            "rounded",
+            "font-body-md",
+            "font-medium",
+            "text-inverse-surface",
+            "border",
+            "border-outline-variant",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary-container",
+            "transition-all"
+          ],
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Kaydet",
+          "classes": [
+            "px-6",
+            "py-2",
+            "rounded",
+            "font-body-md",
+            "font-medium",
+            "bg-primary-container",
+            "text-white",
+            "hover:brightness-110",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background",
+            "focus:ring-primary-container",
+            "transition-all",
+            "flex",
+            "items-center"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Kapsül için bir başlık girin",
+          "placeholder": "Kapsül için bir başlık girin",
+          "name": "title",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "text-on-surface",
+            "font-body-md",
+            "px-4",
+            "py-3",
+            "focus:outline-none",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "transition-all",
+            "placeholder-on-surface-variant/50"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "textarea",
+          "label": "Geleceğe mesajınızı buraya yazın...",
+          "placeholder": "Geleceğe mesajınızı buraya yazın...",
+          "name": "message",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "text-on-surface",
+            "font-body-md",
+            "px-4",
+            "py-3",
+            "focus:outline-none",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "transition-all",
+            "placeholder-on-surface-variant/50",
+            "resize-y"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "date",
+          "label": "release_date",
+          "placeholder": "",
+          "name": "release_date",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-error",
+            "rounded",
+            "text-on-surface",
+            "font-body-md",
+            "px-4",
+            "py-3",
+            "focus:outline-none",
+            "focus:border-error",
+            "focus:ring-2",
+            "focus:ring-error/50",
+            "transition-all",
+            "[color-scheme:dark]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+          "placeholder": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+          "name": "tags",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "rounded",
+            "text-on-surface",
+            "font-body-md",
+            "px-4",
+            "py-3",
+            "focus:outline-none",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "transition-all",
+            "placeholder-on-surface-variant/50"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "close",
+        "error",
+        "save"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "close",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "İptal",
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Kaydet",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "input",
+          "label": "Kapsül için bir başlık girin",
+          "type": "text",
+          "placeholder": "Kapsül için bir başlık girin",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Geleceğe mesajınızı buraya yazın...",
+          "type": "textarea",
+          "placeholder": "Geleceğe mesajınızı buraya yazın...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "release_date",
+          "type": "date",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+          "type": "text",
+          "placeholder": "Örn: kişisel, hedefler, anılar (virgülle ayırın)",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Ekle/Düzenle Formu"
+    },
+    "24db8b7728e344f48d48554e5adf0200": {
+      "screenId": "24db8b7728e344f48d48554e5adf0200",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "font-medium",
+            "fixed",
+            "left-0"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "left-0",
+            "md:left-64",
+            "h-16",
+            "flex",
+            "items-center",
+            "justify-between",
+            "px-6"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "md:ml-64",
+            "pt-24",
+            "px-4",
+            "md:px-margin",
+            "pb-margin",
+            "max-w-7xl",
+            "mx-auto",
+            "w-full"
+          ],
+          "childCount": 46
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "py-3",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-caps",
+            "text-label-caps",
+            "rounded-lg",
+            "hover:brightness-110",
+            "transition-all",
+            "active:scale-95",
+            "duration-150",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "menu",
+          "classes": [
+            "md:hidden",
+            "text-slate-400",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out",
+            "relative"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "hidden",
+            "sm:flex",
+            "px-4",
+            "py-2",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "rounded-lg",
+            "hover:brightness-110",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out",
+            "items-center",
+            "gap-2",
+            "font-body-sm",
+            "text-body-sm",
+            "font-medium"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Tümü",
+          "classes": [
+            "px-4",
+            "py-1.5",
+            "bg-primary-container/20",
+            "text-primary-fixed",
+            "border",
+            "border-primary-container/50",
+            "rounded-md",
+            "font-label-caps",
+            "text-label-caps",
+            "transition-all"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Kilitli",
+          "classes": [
+            "px-4",
+            "py-1.5",
+            "text-slate-400",
+            "hover:text-on-surface",
+            "hover:bg-surface-variant",
+            "rounded-md",
+            "font-label-caps",
+            "text-label-caps",
+            "transition-all"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Açık",
+          "classes": [
+            "px-4",
+            "py-1.5",
+            "text-slate-400",
+            "hover:text-on-surface",
+            "hover:bg-surface-variant",
+            "rounded-md",
+            "font-label-caps",
+            "text-label-caps",
+            "transition-all"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Önizleme",
+          "classes": [
+            "px-6",
+            "py-2",
+            "bg-surface-container",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "rounded-lg",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "font-body-sm",
+            "text-body-sm",
+            "font-medium",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "visibility",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Kapsüllerde ara...",
+          "placeholder": "Kapsüllerde ara...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-background",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "rounded-lg",
+            "pl-10",
+            "pr-4",
+            "py-2",
+            "focus:outline-none",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "transition-all",
+            "placeholder:text-slate-500",
+            "font-body-sm",
+            "text-body-sm"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "add",
+        "menu",
+        "search",
+        "notifications",
+        "account_circle",
+        "lock",
+        "more_horiz",
+        "lock_open",
+        "lock_clock",
+        "auto_awesome",
+        "visibility"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "3"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "menu",
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Tümü",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Kilitli",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Açık",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Önizleme",
+          "icon": "visibility",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Kapsüllerde ara...",
+          "type": "text",
+          "placeholder": "Kapsüllerde ara...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "active": true
+        }
+      ],
+      "title": "Ana Ekran (Dashboard)"
+    },
+    "27bb1672cd8045b6afe26fba2646c286": {
+      "screenId": "27bb1672cd8045b6afe26fba2646c286",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "antialiased",
+            "docked",
+            "full-width"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "font-medium",
+            "fixed",
+            "left-0"
+          ],
+          "childCount": 8
+        },
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "md:ml-64",
+            "md:pt-16",
+            "min-h-screen",
+            "p-gutter"
+          ],
+          "childCount": 28
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-2",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "p-2",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "bg-blue-600",
+            "hover:bg-blue-700",
+            "text-white",
+            "px-4",
+            "py-2",
+            "rounded-md",
+            "font-medium",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "bg-blue-600",
+            "hover:bg-blue-700",
+            "text-white",
+            "py-3",
+            "rounded-lg",
+            "font-medium",
+            "transition-colors",
+            "duration-200",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Verileri Dışa Aktar",
+          "classes": [
+            "w-full",
+            "border",
+            "border-[#334155]",
+            "text-on-background",
+            "hover:bg-[#334155]/30",
+            "py-3",
+            "px-4",
+            "rounded-lg",
+            "font-body-md",
+            "text-body-md",
+            "font-medium",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Tüm Verileri Sil",
+          "classes": [
+            "w-full",
+            "bg-error-container/20",
+            "text-error",
+            "hover:bg-error-container/40",
+            "border",
+            "border-error/50",
+            "py-3",
+            "px-4",
+            "rounded-lg",
+            "font-body-md",
+            "text-body-md",
+            "font-medium",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "delete_forever",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Ara...",
+          "placeholder": "Ara...",
+          "name": "",
+          "classes": [
+            "bg-[#0F172A]",
+            "border-[#334155]",
+            "text-slate-50",
+            "text-sm",
+            "rounded-full",
+            "pl-10",
+            "pr-4",
+            "py-1.5",
+            "focus:border-blue-500",
+            "focus:ring-2",
+            "focus:ring-blue-500/50",
+            "outline-none",
+            "w-64",
+            "transition-all",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "radio",
+          "label": "theme",
+          "placeholder": "",
+          "name": "theme",
+          "classes": [
+            "peer",
+            "sr-only"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "language-select",
+          "placeholder": "",
+          "name": "language-select",
+          "classes": [
+            "w-full",
+            "bg-[#0F172A]",
+            "border",
+            "border-[#334155]",
+            "rounded-lg",
+            "px-4",
+            "py-3",
+            "text-on-background",
+            "font-body-md",
+            "text-body-md",
+            "focus:border-primary-container",
+            "focus:ring-2",
+            "focus:ring-primary-container/50",
+            "outline-none",
+            "appearance-none",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "checkbox",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "sr-only",
+            "peer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "search",
+        "notifications",
+        "account_circle",
+        "add",
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "palette",
+        "dark_mode",
+        "light_mode",
+        "language",
+        "notifications_active",
+        "database",
+        "download",
+        "delete_forever"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Verileri Dışa Aktar",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Tüm Verileri Sil",
+          "icon": "delete_forever",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Ara...",
+          "type": "text",
+          "placeholder": "Ara...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "theme",
+          "type": "radio",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "language-select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "checkbox",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "active": false
+        }
+      ],
+      "title": "Ayarlar Sayfası"
+    },
+    "8245216390c74221b4c5645d485cf099": {
+      "screenId": "8245216390c74221b4c5645d485cf099",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "font-medium",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-slate-900",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "antialiased",
+            "docked",
+            "full-width",
+            "top-0",
+            "border-b"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-64",
+            "pt-16",
+            "min-h-screen",
+            "p-margin",
+            "flex",
+            "flex-col",
+            "gap-margin"
+          ],
+          "childCount": 60
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "bg-blue-600",
+            "text-white",
+            "font-body-sm",
+            "text-body-sm",
+            "py-2.5",
+            "rounded-lg",
+            "font-medium",
+            "hover:bg-blue-700",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-200",
+            "transition-colors",
+            "relative"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-slate-400",
+            "hover:text-slate-200",
+            "transition-colors"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-2",
+            "bg-blue-600/10",
+            "text-blue-500",
+            "px-3",
+            "py-1.5",
+            "rounded-md",
+            "hover:bg-blue-600/20",
+            "transition-colors",
+            "font-medium"
+          ],
+          "icon": "add_circle",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Kapsüllerde ara...",
+          "placeholder": "Kapsüllerde ara...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-[#0F172A]",
+            "border",
+            "border-slate-700",
+            "text-slate-200",
+            "text-sm",
+            "rounded-md",
+            "pl-10",
+            "pr-4",
+            "py-1.5",
+            "focus:outline-none",
+            "focus:border-blue-500",
+            "focus:ring-1",
+            "focus:ring-blue-500",
+            "transition-all",
+            "placeholder-slate-500"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "bg-surface-bright",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "text-sm",
+            "rounded-md",
+            "py-1.5",
+            "pl-3",
+            "pr-8",
+            "focus:ring-1",
+            "focus:ring-primary",
+            "focus:border-primary"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "add",
+        "search",
+        "notifications",
+        "account_circle",
+        "add_circle",
+        "trending_up",
+        "emoji_objects",
+        "lock_open"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "1"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": "add_circle",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Kapsüllerde ara...",
+          "type": "text",
+          "placeholder": "Kapsüllerde ara...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "active": false
+        }
+      ],
+      "title": "İstatistik ve Analizler"
+    },
+    "999fe37fbb4c4968880b4932be9ec0b6": {
+      "screenId": "999fe37fbb4c4968880b4932be9ec0b6",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "bg-slate-900",
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-64",
+            "border-r",
+            "border-slate-800",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "left-64",
+            "h-16",
+            "flex",
+            "items-center",
+            "justify-between",
+            "px-6",
+            "z-40"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "mt-16",
+            "p-gutter",
+            "flex-1",
+            "overflow-y-auto",
+            "bg-background",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "relative"
+          ],
+          "childCount": 5
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "bg-slate-800/50",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-200",
+            "border",
+            "border-slate-700",
+            "transition-all",
+            "font-inter",
+            "text-sm",
+            "font-medium",
+            "py-3",
+            "rounded-DEFAULT",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "text-blue-600",
+            "font-inter",
+            "text-sm",
+            "antialiased",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-DEFAULT",
+            "border",
+            "border-blue-600/30",
+            "font-medium"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "İlk Kapsülünü Oluştur",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:bg-inverse-primary",
+            "hover:text-white",
+            "transition-all",
+            "duration-300",
+            "font-body-md",
+            "text-body-md",
+            "font-medium",
+            "px-8",
+            "py-4",
+            "rounded-DEFAULT",
+            "flex",
+            "items-center",
+            "gap-3",
+            "border",
+            "border-primary/20",
+            "shadow-lg",
+            "group"
+          ],
+          "icon": "add_circle",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "add",
+        "notifications",
+        "account_circle",
+        "add_circle"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "3"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "İlk Kapsülünü Oluştur",
+          "icon": "add_circle",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": "add",
+          "active": false
+        }
+      ],
+      "title": "Boş Durum Sayfası"
+    },
+    "a2cd9c0c64f2438db062185910dc7edb": {
+      "screenId": "a2cd9c0c64f2438db062185910dc7edb",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "left-0",
+            "top-0",
+            "h-full",
+            "w-64",
+            "border-r",
+            "border-slate-800",
+            "bg-slate-900",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "left-64",
+            "h-16",
+            "flex",
+            "items-center",
+            "justify-between",
+            "px-6",
+            "z-40"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "ml-64",
+            "mt-16",
+            "flex-1",
+            "h-[calc(100vh-64px)]",
+            "flex",
+            "items-center",
+            "justify-center",
+            "bg-background",
+            "p-8",
+            "overflow-y-auto"
+          ],
+          "childCount": 10
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "classes": [
+            "w-full",
+            "bg-blue-600",
+            "text-white",
+            "font-inter",
+            "text-sm",
+            "font-medium",
+            "py-2",
+            "px-4",
+            "rounded-lg",
+            "hover:bg-blue-700",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "flex",
+            "items-center",
+            "justify-center",
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "flex",
+            "items-center",
+            "justify-center",
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "text-slate-400",
+            "hover:bg-slate-800",
+            "hover:text-slate-50",
+            "transition-colors",
+            "duration-200",
+            "ease-in-out"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "classes": [
+            "ml-2",
+            "bg-blue-600/10",
+            "text-blue-600",
+            "dark:text-blue-500",
+            "font-inter",
+            "text-sm",
+            "antialiased",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "hover:bg-blue-600/20",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Verileri Temizle",
+          "classes": [
+            "px-6",
+            "py-3",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "font-label-caps",
+            "text-label-caps",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Tekrar Dene",
+          "classes": [
+            "px-6",
+            "py-3",
+            "bg-primary",
+            "text-on-primary",
+            "rounded-DEFAULT",
+            "font-label-caps",
+            "text-label-caps",
+            "hover:brightness-110",
+            "transition-all",
+            "flex",
+            "items-center",
+            "gap-2",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background",
+            "shadow-sm"
+          ],
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "href": "#",
+          "classes": [
+            "font-inter",
+            "text-sm",
+            "font-medium"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "href": "#",
+          "classes": [
+            "font-inter",
+            "text-sm",
+            "font-medium"
+          ],
+          "icon": "timeline",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "href": "#",
+          "classes": [
+            "font-inter",
+            "text-sm",
+            "font-medium"
+          ],
+          "icon": "archive",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "font-inter",
+            "text-sm",
+            "font-medium"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "timeline",
+        "archive",
+        "settings",
+        "notifications",
+        "account_circle",
+        "error",
+        "terminal",
+        "refresh"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-secondary-fixed": "#0d1c2e",
+        "on-secondary": "#233144",
+        "surface-bright": "#373942",
+        "primary-fixed-dim": "#b4c5ff",
+        "inverse-primary": "#0053db",
+        "on-primary-fixed": "#00174b",
+        "secondary-fixed": "#d5e3fc",
+        "primary": "#b4c5ff",
+        "surface-container": "#1d1f27",
+        "tertiary-fixed": "#ffdbcd",
+        "surface-container-low": "#191b23",
+        "on-surface": "#e1e2ed",
+        "on-primary-container": "#eeefff",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-tertiary": "#581e00",
+        "on-error-container": "#ffdad6",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-background": "#e1e2ed",
+        "inverse-surface": "#e1e2ed",
+        "outline": "#8d90a0",
+        "background": "#11131b",
+        "error": "#ffb4ab",
+        "surface": "#11131b",
+        "outline-variant": "#434655",
+        "on-error": "#690005",
+        "secondary-fixed-dim": "#b9c7df",
+        "primary-container": "#2563eb",
+        "on-secondary-fixed-variant": "#3a485b",
+        "secondary-container": "#3c4a5e",
+        "surface-variant": "#32343d",
+        "error-container": "#93000a",
+        "surface-tint": "#b4c5ff",
+        "surface-dim": "#11131b",
+        "on-primary": "#002a78",
+        "surface-container-high": "#282a32",
+        "inverse-on-surface": "#2e3039",
+        "tertiary": "#ffb596",
+        "primary-fixed": "#dbe1ff",
+        "tertiary-container": "#bc4800",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-container": "#ffede6",
+        "surface-container-lowest": "#0c0e16",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#32343d",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#c3c6d7"
+      },
+      "fonts": [
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "3"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Yeni Kapsül",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Verileri Temizle",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Tekrar Dene",
+          "icon": "refresh",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Kapsül Vault Güvenli Arşiv",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Panel",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Zaman Çizelgesi",
+          "icon": "timeline",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Arşiv",
+          "icon": "archive",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Ayarlar",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Kapsül Oluştur",
+          "icon": null,
+          "active": false
+        }
+      ],
+      "title": "Hata Durum Sayfası"
+    }
+  }
+}
